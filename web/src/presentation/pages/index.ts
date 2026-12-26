@@ -40,7 +40,7 @@ const HomePage = ({ data }: PageProps<typeof load>) => {
   Tasks();
   Stage({
     id: "stage-eave", picture: "eave", alt: stringResource("home_eave_alt"), title: stringResource("home_eave_title"), text: stringResource("home_eave_text"),
-    action: { label: stringResource("home_eave_action"), href: "/news/atap-lebih-lebar-dari-kaca" },
+    action: { label: stringResource("home_eave_action"), href: "/news/why-our-roof-is-wider-than-the-glass" },
   });
   Lineup(data.cars);
   Stage({

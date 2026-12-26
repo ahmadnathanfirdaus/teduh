@@ -54,7 +54,7 @@ const ElectricPage = ({ data }: PageProps<typeof load>) => {
       columns: [
         { header: stringResource("prices_model"), cell: (c) => c.name },
         { header: stringResource("data_dc"), align: "end", cell: (c) => `${c.facts.dcKw} kW`, ...onlyWithRoom },
-        { header: stringResource("measure_fast_charging"), align: "end", cell: (c) => formatMinutes(c.facts.dcMinutes, locale) },
+        { header: stringResource("way_time"), align: "end", cell: (c) => formatMinutes(c.facts.dcMinutes, locale) },
         { header: stringResource("way_gain"), align: "end", cell: (c) => `${formatNumber(Math.round((baseVariant(c).rangeKm * 0.7) / 10) * 10, locale)} km` },
       ],
     });

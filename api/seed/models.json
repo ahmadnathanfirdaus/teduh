@@ -22,7 +22,7 @@
       "coolingKw": 0.8,
       "weightKg": 1090,
       "luggageL": 230,
-      "launchColor": "abu"
+      "launchColor": "rain"
     },
     "variants": [
       {
@@ -31,16 +31,36 @@
         "rangeKm": 245,
         "priceIdr": 239000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Payung"
           },
-          "en": {
+          "id": {
             "name": "Payung"
           }
         }
       }
     ],
     "texts": {
+      "en": {
+        "name": "Payung",
+        "meaning": "umbrella, the thing you take everywhere",
+        "tagline": "Fits the alley. Stays dry in the rain.",
+        "intro": "Our smallest car. At 158 centimeters wide, it leaves room for the motorbike coming the other way.",
+        "story": [
+          {
+            "title": "158 centimeters wide",
+            "body": "We measured neighborhood alleys in Semarang, Bandung, and Jakarta before we drew the first line. Wherever a food cart gets through, so does the Payung, with its mirrors out.",
+            "picture": "lane",
+            "alt": "A white Payung in a narrow alley at night, house lights on both sides"
+          },
+          {
+            "title": "Turns around in one go",
+            "body": "With no engine between them, the front wheels can turn farther. The turning circle is 8.8 meters, so two lanes are enough, and you do not have to back up.",
+            "picture": "turn",
+            "alt": "A white Payung seen from above in a dark studio, its front wheels fully turned on a yellow circle"
+          }
+        ]
+      },
       "id": {
         "name": "Payung",
         "meaning": "payung, yang dibawa ke mana-mana",
@@ -58,26 +78,6 @@
             "body": "Roda depannya berbelok lebih dalam karena tidak ada mesin di antaranya. Lingkaran putarnya 8,8 meter: cukup di jalan dua lajur tanpa mundur.",
             "picture": "turn",
             "alt": "Payung putih dari atas di studio gelap, roda depannya berbelok penuh di atas garis kuning berbentuk lingkaran"
-          }
-        ]
-      },
-      "en": {
-        "name": "Payung",
-        "meaning": "umbrella, the thing you take everywhere",
-        "tagline": "Fits the lane. Stays dry in the rain.",
-        "intro": "Our smallest car. It is 158 centimetres wide, which leaves room for the motorbike coming the other way.",
-        "story": [
-          {
-            "title": "158 centimetres wide",
-            "body": "We measured village lanes in Semarang, Bandung, and Jakarta before we drew the first line. Where a food cart gets through, Payung gets through, with its mirrors out.",
-            "picture": "lane",
-            "alt": "A white Payung in a narrow lane at night, house lamps lit on both sides"
-          },
-          {
-            "title": "One turn is enough",
-            "body": "With no engine between them, the front wheels turn further in. The turning circle is 8.8 metres: enough for a two-lane road without reversing.",
-            "picture": "turn",
-            "alt": "A white Payung from above in a dark studio, its front wheels fully turned on a yellow circle"
           }
         ]
       }
@@ -106,7 +106,7 @@
       "coolingKw": 1.0,
       "weightKg": 1540,
       "luggageL": 390,
-      "launchColor": "kunyit"
+      "launchColor": "turmeric"
     },
     "variants": [
       {
@@ -115,10 +115,10 @@
         "rangeKm": 385,
         "priceIdr": 398000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Selasar"
           },
-          "en": {
+          "id": {
             "name": "Selasar"
           }
         }
@@ -129,16 +129,36 @@
         "rangeKm": 475,
         "priceIdr": 449000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Selasar Jauh"
           },
-          "en": {
+          "id": {
             "name": "Selasar Jauh"
           }
         }
       }
     ],
     "texts": {
+      "en": {
+        "name": "Selasar",
+        "meaning": "the covered walkway along a house",
+        "tagline": "Shelter that moves.",
+        "intro": "Five seats, 385 kilometers, and a roof wider than the glass. It was the first car we built, and it is still the one we take home most often.",
+        "story": [
+          {
+            "title": "A roof that shades the glass",
+            "body": "The edge of the roof reaches out 5 centimeters, like the eaves of a Javanese house. In the rain, you can leave the side windows open by two fingers. At noon, the shadow ends right at the edge of the glass.",
+            "picture": "eave",
+            "alt": "The edge of a yellow roof up close, with raindrops about to fall"
+          },
+          {
+            "title": "Bright, even under a bridge",
+            "body": "In heavy rain, the front light bar is visible from 200 meters. The eight drops below it light up when you turn.",
+            "picture": "shelter",
+            "alt": "A yellow Selasar sheltering under an overpass, with heavy rain and city towers behind it"
+          }
+        ]
+      },
       "id": {
         "name": "Selasar",
         "meaning": "selasar, lorong beratap di samping rumah",
@@ -156,26 +176,6 @@
             "body": "Garis lampu depannya terlihat dari 200 meter di tengah hujan. Delapan tetes di bawahnya ikut menyala saat Anda berbelok.",
             "picture": "shelter",
             "alt": "Selasar kuning berteduh di bawah jalan layang, hujan deras dan gedung kota di belakangnya"
-          }
-        ]
-      },
-      "en": {
-        "name": "Selasar",
-        "meaning": "the roofed passage along a house",
-        "tagline": "Shelter that moves.",
-        "intro": "Five seats, 385 kilometres, and a roof wider than its glass. It is the first car we made, and still the one we most often take home.",
-        "story": [
-          {
-            "title": "A roof that shades the glass",
-            "body": "The edge of the roof reaches out by 5 centimetres, like the eave of a Javanese house. The side windows can stay open by two fingers in the rain. At noon, its shadow ends right at the edge of the glass.",
-            "picture": "eave",
-            "alt": "The edge of a yellow roof from close by, raindrops hanging before they fall"
-          },
-          {
-            "title": "Seen from under the bridge",
-            "body": "In heavy rain, the line of the front lamp is visible from 200 metres. The eight drops below it light up when you turn.",
-            "picture": "shelter",
-            "alt": "A yellow Selasar sheltering under a flyover, with heavy rain and the towers of the city behind it"
           }
         ]
       }
@@ -204,7 +204,7 @@
       "coolingKw": 1.5,
       "weightKg": 1960,
       "luggageL": 260,
-      "launchColor": "lumut"
+      "launchColor": "moss"
     },
     "variants": [
       {
@@ -213,10 +213,10 @@
         "rangeKm": 430,
         "priceIdr": 549000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Serambi"
           },
-          "en": {
+          "id": {
             "name": "Serambi"
           }
         }
@@ -227,16 +227,36 @@
         "rangeKm": 430,
         "priceIdr": 579000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Serambi Enam"
           },
-          "en": {
+          "id": {
             "name": "Serambi Enam"
           }
         }
       }
     ],
     "texts": {
+      "en": {
+        "name": "Serambi",
+        "meaning": "the veranda, where everyone sits",
+        "tagline": "Seven seats. A breeze for each one.",
+        "intro": "For the long drive home for the holidays, the school run, and the whole family at once. All three rows have their own air vents, and the third is big enough for adults.",
+        "story": [
+          {
+            "title": "Stays cool while parked",
+            "body": "The battery runs the air conditioning without starting anything that smokes. Turn it on from your phone ten minutes before you leave, and the steering wheel is cool enough to touch.",
+            "picture": "noon",
+            "alt": "A white Serambi in front of a whitewashed wall at noon, its roof shading the glass"
+          },
+          {
+            "title": "Charge at home, at night",
+            "body": "With an 11 kW wall charger, going from empty to full takes 6.8 hours. If you drive 40 kilometers a day, one night on an ordinary outlet is enough.",
+            "picture": "charge",
+            "alt": "A green Serambi charging in a wooden carport in light rain"
+          }
+        ]
+      },
       "id": {
         "name": "Serambi",
         "meaning": "serambi, tempat semua orang duduk",
@@ -254,26 +274,6 @@
             "body": "Dari kosong sampai penuh 6,8 jam dengan pengisi dinding 11 kW. Untuk pemakaian harian 40 kilometer, colokan biasa pun cukup semalam.",
             "picture": "charge",
             "alt": "Serambi hijau diisi daya di bawah garasi kayu saat gerimis"
-          }
-        ]
-      },
-      "en": {
-        "name": "Serambi",
-        "meaning": "the veranda, where everybody sits",
-        "tagline": "Seven seats, and a breeze for each.",
-        "intro": "For the long way home, the school run, and the whole family at once. All three rows have air vents of their own, and the third is large enough for adults.",
-        "story": [
-          {
-            "title": "Cool while it is parked",
-            "body": "The battery runs the air conditioning without starting anything that smokes. Turn it on from your phone ten minutes before you leave, and you can touch the steering wheel.",
-            "picture": "noon",
-            "alt": "A white Serambi in front of a lime wall at noon, its roof throwing shade on the glass"
-          },
-          {
-            "title": "Charge at home, at night",
-            "body": "From empty to full takes 6.8 hours with an 11 kW wall charger. For 40 kilometres a day, an ordinary socket is enough overnight.",
-            "picture": "charge",
-            "alt": "A green Serambi charging under a wooden carport in light rain"
           }
         ]
       }
@@ -302,7 +302,7 @@
       "coolingKw": 1.3,
       "weightKg": 2080,
       "luggageL": 620,
-      "launchColor": "bata"
+      "launchColor": "brick"
     },
     "variants": [
       {
@@ -311,10 +311,10 @@
         "rangeKm": 440,
         "priceIdr": 639000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Lumbung"
           },
-          "en": {
+          "id": {
             "name": "Lumbung"
           }
         }
@@ -325,16 +325,36 @@
         "rangeKm": 410,
         "priceIdr": 698000000,
         "texts": {
-          "id": {
+          "en": {
             "name": "Lumbung Empat Roda"
           },
-          "en": {
+          "id": {
             "name": "Lumbung Empat Roda"
           }
         }
       }
     ],
     "texts": {
+      "en": {
+        "name": "Lumbung",
+        "meaning": "the barn where the harvest is kept",
+        "tagline": "For roads that are not finished yet.",
+        "intro": "25 centimeters of ground clearance, 620 liters of cargo space, and a household outlet at the back. For the plantation, the pier, and the island on the other side.",
+        "story": [
+          {
+            "title": "Through 70 centimeters of water",
+            "body": "The battery and the motor are sealed, and no air has to come in at the front. Go slowly, and turn around if you cannot see the road.",
+            "picture": "flood",
+            "alt": "A brick-red Lumbung driving through a flooded street in the rain"
+          },
+          {
+            "title": "Power for the other island",
+            "body": "The outlet at the back supplies 3.6 kW: enough for a refrigerated fish box, a drill, or the lights of a house for two nights.",
+            "picture": "ferry",
+            "alt": "A gray Lumbung on the deck of a ferry at dusk, an island on the horizon"
+          }
+        ]
+      },
       "id": {
         "name": "Lumbung",
         "meaning": "lumbung, tempat menyimpan hasil panen",
@@ -352,26 +372,6 @@
             "body": "Stopkontak di belakang memberi 3,6 kW: cukup untuk kotak ikan berpendingin, bor, atau lampu satu rumah selama dua malam.",
             "picture": "ferry",
             "alt": "Lumbung abu-abu di geladak kapal feri saat senja, pulau di cakrawala"
-          }
-        ]
-      },
-      "en": {
-        "name": "Lumbung",
-        "meaning": "the barn that keeps the harvest",
-        "tagline": "For roads that are not finished yet.",
-        "intro": "25 centimetres above the ground, 620 litres of luggage, and a household socket at the back. For the plantation, the pier, and the island on the other side.",
-        "story": [
-          {
-            "title": "Through 70 centimetres of water",
-            "body": "The battery and the motor are sealed, and no air has to come in at the front. Go slowly, and turn around when you cannot see the road.",
-            "picture": "flood",
-            "alt": "A brick red Lumbung driving through a flooded street in the rain"
-          },
-          {
-            "title": "Power for the other island",
-            "body": "The socket at the back gives 3.6 kW: enough for a cooled fish box, a drill, or the lamps of a house for two nights.",
-            "picture": "ferry",
-            "alt": "A grey Lumbung on the deck of a ferry at dusk, an island on the horizon"
           }
         ]
       }

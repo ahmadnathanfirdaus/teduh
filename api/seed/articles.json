@@ -1,10 +1,45 @@
 [
   {
-    "slug": "atap-lebih-lebar-dari-kaca",
+    "slug": "why-our-roof-is-wider-than-the-glass",
     "published_on": "2026-12-08",
     "minutes": 3,
     "picture": "noon",
     "texts": {
+      "en": {
+        "title": "Why our roof is wider than the glass",
+        "summary": "Five centimeters that shade the glass at noon and carry the rain away from the window.",
+        "alt": "A white Serambi at noon, its roof shading the side windows",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Houses in this country are rarely built without eaves. The overhanging edge of the roof keeps the walls in the shade and lets the rain fall clear of the windows. Cars, for some reason, never got any."
+          },
+          {
+            "type": "heading",
+            "text": "What changes at noon"
+          },
+          {
+            "type": "paragraph",
+            "text": "Near the equator, the midday sun is almost directly overhead. A roof that reaches out five centimeters is enough to keep direct sunlight off most of the side glass between eleven and one."
+          },
+          {
+            "type": "heading",
+            "text": "What changes in the rain"
+          },
+          {
+            "type": "paragraph",
+            "text": "Water runs off the roof five centimeters away from the glass. You can leave the window open by two fingers without getting your arm wet, as long as the car is moving slowly or standing still."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Below 40 km/h, a window open by two fingers stays dry.",
+              "Above that, the wind carries water in. Close it.",
+              "In a car wash, close everything."
+            ]
+          }
+        ]
+      },
       "id": {
         "title": "Kenapa atap kami lebih lebar dari kacanya",
         "summary": "Lima sentimeter yang meneduhkan kaca saat siang dan mengalirkan hujan menjauh dari jendela.",
@@ -39,50 +74,54 @@
             ]
           }
         ]
-      },
-      "en": {
-        "title": "Why our roof is wider than the glass",
-        "summary": "Five centimetres that shade the glass at noon and lead the rain away from the window.",
-        "alt": "A white Serambi at noon, its roof throwing shade on the side windows",
-        "body": [
-          {
-            "type": "paragraph",
-            "text": "Houses in this country are rarely built without an eave. The edge of the roof that reaches out keeps the wall in the shade and lets the rain fall away from the window. Cars, for some reason, never got one."
-          },
-          {
-            "type": "heading",
-            "text": "What changes at noon"
-          },
-          {
-            "type": "paragraph",
-            "text": "Near the equator the midday sun stands almost straight above. Five centimetres of roof are enough to keep direct light off most of the side glass between eleven and one."
-          },
-          {
-            "type": "heading",
-            "text": "What changes in the rain"
-          },
-          {
-            "type": "paragraph",
-            "text": "Water from the roof falls five centimetres outside the glass. The window can stay open by two fingers without a wet arm, as long as the car moves slowly or stands still."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Below 40 km/h, a window open by two fingers stays dry.",
-              "Above that, the wind carries water in. Close it.",
-              "In a car wash, close everything."
-            ]
-          }
-        ]
       }
     }
   },
   {
-    "slug": "berapa-dalam-boleh-menerjang",
+    "slug": "how-deep-is-too-deep",
     "published_on": "2026-11-24",
     "minutes": 4,
     "picture": "flood",
     "texts": {
+      "en": {
+        "title": "How deep is too deep?",
+        "summary": "The limit is 45 to 70 centimeters, depending on the model. How you measure it matters more than the number.",
+        "alt": "A brick-red Lumbung driving through a flooded street",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "An electric motor does not breathe air, so it cannot choke on water the way an engine does. That is no reason to drive into a flood. Knee-deep moving water can push a two-ton car aside."
+          },
+          {
+            "type": "heading",
+            "text": "The limit for each model"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Payung: 45 cm",
+              "Selasar and Serambi: 50 cm",
+              "Lumbung: 70 cm"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Before you drive in"
+          },
+          {
+            "type": "paragraph",
+            "text": "Watch the vehicles ahead. When the water is above the middle of a motorbike’s wheels, it is about 30 centimeters deep. If you cannot see the road and nobody else is driving through, turn around."
+          },
+          {
+            "type": "heading",
+            "text": "Afterward"
+          },
+          {
+            "type": "paragraph",
+            "text": "Press the brake gently a few times to dry it. If water came over the door sills, take the car to a dealer, and do not charge it until it has been checked."
+          }
+        ]
+      },
       "id": {
         "title": "Berapa dalam boleh menerjang genangan",
         "summary": "Batasnya 45 sampai 70 sentimeter, tergantung modelnya. Cara mengukurnya lebih penting dari angkanya.",
@@ -121,54 +160,39 @@
             "text": "Injak rem pelan beberapa kali supaya kering. Kalau air sempat melewati ambang pintu, bawa ke diler dan jangan diisi daya dulu."
           }
         ]
-      },
-      "en": {
-        "title": "How deep is too deep",
-        "summary": "The limit is 45 to 70 centimetres, depending on the model. How you measure it matters more than the number.",
-        "alt": "A brick red Lumbung driving through a flooded street",
-        "body": [
-          {
-            "type": "paragraph",
-            "text": "An electric car breathes no air, so its motor cannot swallow water the way an engine does. That is no reason to drive into a flood. Moving water at knee height can push a car of two tonnes aside."
-          },
-          {
-            "type": "heading",
-            "text": "The limit of each model"
-          },
-          {
-            "type": "list",
-            "items": [
-              "Payung: 45 cm",
-              "Selasar and Serambi: 50 cm",
-              "Lumbung: 70 cm"
-            ]
-          },
-          {
-            "type": "heading",
-            "text": "Before you go in"
-          },
-          {
-            "type": "paragraph",
-            "text": "Watch the vehicles ahead. When water reaches the middle of a motorbike wheel, it is about 30 centimetres deep. When you cannot see the road and nobody is driving through, turn around."
-          },
-          {
-            "type": "heading",
-            "text": "Afterwards"
-          },
-          {
-            "type": "paragraph",
-            "text": "Press the brake gently a few times until it is dry. If water came over the door sill, take the car to a dealer and do not charge it before that."
-          }
-        ]
       }
     }
   },
   {
-    "slug": "menyeberang-dengan-mobil-listrik",
+    "slug": "taking-an-electric-car-on-the-ferry",
     "published_on": "2026-11-10",
     "minutes": 3,
     "picture": "ferry",
     "texts": {
+      "en": {
+        "title": "Taking an electric car on the ferry",
+        "summary": "Charge just enough before you board, and keep four things in mind.",
+        "alt": "A gray Lumbung on the deck of a ferry at dusk",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Boarding a ferry with an electric car is much like boarding with any other. The only difference is the battery, and the crew has a right to know about it."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Tell the ticket office that your car is electric.",
+              "Board with the battery between 30 and 80 percent. It does not have to be full.",
+              "Set the parking brake, switch the car off, and unplug everything from the outlets.",
+              "Do not charge on board."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Allow for the wait as well. In a Selasar, two hours of air conditioning use about 2 kWh, or roughly 15 kilometers of driving."
+          }
+        ]
+      },
       "id": {
         "title": "Menyeberang dengan mobil listrik",
         "summary": "Isi secukupnya sebelum naik kapal, dan empat hal yang perlu dilakukan di geladak.",
@@ -192,39 +216,42 @@
             "text": "Perhitungkan juga antrean. Pendingin yang menyala selama dua jam di Selasar memakai sekitar 2 kWh, kira-kira 15 kilometer perjalanan."
           }
         ]
-      },
-      "en": {
-        "title": "Taking an electric car on the ferry",
-        "summary": "Charge just enough before you board, and four things to do on deck.",
-        "alt": "A grey Lumbung on the deck of a ferry at dusk",
-        "body": [
-          {
-            "type": "paragraph",
-            "text": "Boarding a ferry with an electric car is much like boarding with any other. Only the battery is different, and the crew has a right to know about it."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Tell the ticket office that your car is electric.",
-              "Board with 30 to 80 percent. It does not have to be full.",
-              "Set the parking brake, turn the car off, and unplug everything from the socket.",
-              "Do not charge on board."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Plan for the queue as well. In a Selasar, two hours of air conditioning use about 2 kWh, which is roughly 15 kilometres of driving."
-          }
-        ]
       }
     }
   },
   {
-    "slug": "mengisi-di-rumah-2200-va",
+    "slug": "charging-at-home-on-2200-va",
     "published_on": "2026-10-20",
     "minutes": 4,
     "picture": "charge",
     "texts": {
+      "en": {
+        "title": "Charging at home on 2,200 VA",
+        "summary": "It works, as long as you do it at night and not every air conditioner is on.",
+        "alt": "A green Serambi charging in a wooden carport in light rain",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "The cable that comes with the car can be set to 1.3 kW or 2.2 kW. On a 2,200 VA connection, use 1.3 kW and start after ten at night."
+          },
+          {
+            "type": "heading",
+            "text": "The math"
+          },
+          {
+            "type": "paragraph",
+            "text": "Eight hours at 1.3 kW give you about 10 kWh. In a Selasar, that is enough for 60 to 75 kilometers, farther than most people in the city drive in a day."
+          },
+          {
+            "type": "heading",
+            "text": "When you need more power"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you drive more than 80 kilometers every day, get a separate connection with a wall charger. Our dealers will help you arrange it."
+          }
+        ]
+      },
       "id": {
         "title": "Mengisi di rumah dengan listrik 2.200 VA",
         "summary": "Bisa, asalkan malam hari dan pendingin kamar tidak menyala semuanya.",
@@ -251,42 +278,30 @@
             "text": "Kalau Anda menempuh lebih dari 80 kilometer setiap hari, pasang sambungan terpisah dengan pengisi dinding. Diler kami membantu mengurusnya."
           }
         ]
-      },
-      "en": {
-        "title": "Charging at home on 2,200 VA",
-        "summary": "It works, as long as it is at night and not every air conditioner is running.",
-        "alt": "A green Serambi charging under a wooden carport in light rain",
-        "body": [
-          {
-            "type": "paragraph",
-            "text": "The cable that comes with the car can be set to 1.3 kW or 2.2 kW. With a 2,200 VA connection, use 1.3 kW and start after ten in the evening."
-          },
-          {
-            "type": "heading",
-            "text": "The sum"
-          },
-          {
-            "type": "paragraph",
-            "text": "Eight hours at 1.3 kW give about 10 kWh. In a Selasar that is enough for 60 to 75 kilometres, further than most people in the city drive in a day."
-          },
-          {
-            "type": "heading",
-            "text": "When you need more power"
-          },
-          {
-            "type": "paragraph",
-            "text": "If you drive more than 80 kilometres every day, get a separate connection with a wall charger. Our dealers help you arrange it."
-          }
-        ]
       }
     }
   },
   {
-    "slug": "payung-mulai-dirakit",
+    "slug": "payung-goes-into-production",
     "published_on": "2026-09-15",
     "minutes": 2,
     "picture": "works",
     "texts": {
+      "en": {
+        "title": "The Payung goes into production in Kendal",
+        "summary": "Our fourth model is built on the same line as the Selasar and shares 212 parts with it.",
+        "alt": "A row of Teduh cars in the assembly hall under long strip lights",
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "As of this week, the Payung is rolling off the same line as the Selasar. The two share 212 parts, from the motor to the door handles. That is what keeps the price under 250 million rupiah."
+          },
+          {
+            "type": "paragraph",
+            "text": "The first customer cars leave the factory in November. If you order now, expect to wait about ten weeks."
+          }
+        ]
+      },
       "id": {
         "title": "Payung mulai dirakit di Kendal",
         "summary": "Model keempat kami memakai jalur yang sama dengan Selasar, dengan 212 bagian yang sama.",
@@ -299,21 +314,6 @@
           {
             "type": "paragraph",
             "text": "Mobil pertama untuk pelanggan keluar pada bulan November. Yang memesan sekarang menunggu sekitar sepuluh minggu."
-          }
-        ]
-      },
-      "en": {
-        "title": "Payung goes into production in Kendal",
-        "summary": "Our fourth model uses the same line as Selasar, and 212 of the same parts.",
-        "alt": "A row of Teduh cars in the assembly hall under long lamps",
-        "body": [
-          {
-            "type": "paragraph",
-            "text": "From this week, Payung leaves the same line as Selasar. The two share 212 parts, from the motor to the door handles. That is what keeps its price below 250 million rupiah."
-          },
-          {
-            "type": "paragraph",
-            "text": "The first cars for customers leave in November. Whoever orders now waits about ten weeks."
           }
         ]
       }

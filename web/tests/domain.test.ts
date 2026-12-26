@@ -87,7 +87,7 @@ describe("people and dealers", () => {
   it("accepts phone numbers as people write them", () => {
     expect(["0812 5550 0123", "+62 (21) 5550-0108", "12345678"].every(isPhone)).toBe(true);
     expect(["0812", "abcdefgh", "0812x5550123"].some(isPhone)).toBe(false);
-    expect([isEmail(" ani@contoh.id "), isEmail("ani@contoh")]).toEqual([true, false]);
+    expect([isEmail(" ani@example.test "), isEmail("ani@example")]).toEqual([true, false]);
   });
   it("finds dealers by city, by street, and by charger", () => {
     const dealers = [{ city: "Bandung", address: "Jl. Atap 3", fastChargingKw: 120 }, { city: "Manado", address: "Jl. Kanopi 9", fastChargingKw: 0 }] as Dealer[];

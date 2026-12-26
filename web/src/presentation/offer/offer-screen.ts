@@ -17,7 +17,7 @@ const Ticket = lazyComposable(() => import("../shared/ticket.ts").then((m) => m.
 const rememberOfferForm = (vm: OfferViewModel) => {
   const locale = rememberLocale();
   return rememberFormState<OfferRequest>({
-    initial: { variant: "selasar", color: "kunyit", dealer: "", downPaymentPercent: 30, months: 36, ...NOBODY },
+    initial: { variant: "selasar", color: "turmeric", dealer: "", downPaymentPercent: 30, months: 36, ...NOBODY },
     rules: { dealer: Rules.required(() => errorText(locale, "dealer", "required")), ...personRules(locale) },
     saveable: { except: ["consent", "website"] },
     errorSummary: (errors) => getString(locale, "form_errors", errors.length),

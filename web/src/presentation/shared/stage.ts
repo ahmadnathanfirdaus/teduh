@@ -57,8 +57,9 @@ interface StageProps {
 /** One topic: a picture, a short title, and one button. */
 export const Stage = ({ picture, alt, title, text, action, id }: StageProps) => {
   PictureStage({ behind: () => Scene({ name: picture, alt, modifier: Modifier.cover().then(besideText) }), labelledBy: id }, () => {
+    // On wide screens a long title would run into the car, so it breaks before that.
     Column({ modifier: Modifier.widthIn({ max: "min(100%, 560px)" }).css({ gap: theme.space.m }) }, () => {
-      BasicText(title, { as: "h2", style: theme.text.title, modifier: Modifier.id(id).css({ "text-wrap": "balance" }) });
+      BasicText(title, { as: "h2", style: theme.text.title, modifier: Modifier.id(id).css({ "text-wrap": "balance" }).lg((m) => m.widthIn({ max: "9.4em" })) });
       if (text) BasicText(text, { as: "p", style: theme.text.lead, modifier: Modifier.css({ "text-wrap": "pretty", "max-width": "28.1em" }) });
       if (action) ActionLink(action.label, { href: action.href, modifier: Modifier.margin({ top: 8 }) });
     });

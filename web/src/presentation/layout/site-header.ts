@@ -1,5 +1,5 @@
 import { BasicText, Element, Icon, Link, LocalRouter, Row, key, mutableStateOf, remember, rememberIsCurrentPath, rememberLocale, rememberRoute } from "compose-typescript";
-import { LOCALES, stringResource } from "../../resources/strings.ts";
+import { LOCALES, getString, stringResource } from "../../resources/strings.ts";
 import { Container } from "../shared/container.ts";
 import { ActionLink } from "../shared/action.ts";
 import { Modifier } from "../theme/modifier.ts";
@@ -18,8 +18,8 @@ const LanguageLink = () => {
   const other = LOCALES.find((l) => l !== locale)!;
   Link({
     // The page for unknown addresses has none of its own.
-    href: path === "/404" ? "/" : path, locale: other, contentDescription: stringResource("language_switch"),
-    modifier: link.css({ "justify-content": "center" }).widthIn({ min: 44 }).hover((m) => m.css({ "box-shadow": underlined })),
+    href: path === "/404" ? "/" : path, locale: other, contentDescription: getString(other, "language_read"),
+    modifier: link.attr("lang", other).css({ "justify-content": "center" }).widthIn({ min: 44 }).hover((m) => m.css({ "box-shadow": underlined })),
   }, () => BasicText(other.toUpperCase(), { style: theme.text.label }));
 };
 

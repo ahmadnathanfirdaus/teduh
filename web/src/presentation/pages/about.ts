@@ -18,7 +18,7 @@ export const meta: PageMetaBuilder<typeof load> = ({ locale }) => ({
 const AboutPage = ({ data }: PageProps<typeof load>) => {
   useEaveCss();
   PictureStage({ labelledBy: "about", behind: () => Scene({ name: "shelter", alt: stringResource("home_film_alt"), priority: true, modifier: Modifier.cover().then(besideText) }) }, () => {
-    BasicText(stringResource("about_title"), { as: "h1", style: theme.text.hero, modifier: Modifier.id("about").widthIn({ max: "7.9em" }) });
+    BasicText(stringResource("about_title"), { as: "h1", style: theme.text.hero, modifier: Modifier.id("about").widthIn({ max: "6em" }) });
   });
   Section({}, () => {
     Grid({ columns: { base: 1, lg: 2 }, gap: "clamp(24px, 5vw, 96px)" }, () => {

@@ -34,10 +34,10 @@ bun run typecheck
 | `/electric` | A calculator for the range with the air conditioning on, and for charging at home |
 | `/dealers` | A map without a map service |
 | `/test-drive` | A form in four steps, with free times from the API |
-| `/offer` | Instalments, worked out while people choose |
+| `/offer` | Monthly payments, worked out while people choose |
 | `/news` | Search on the server, articles |
 
-All of it in Indonesian and in English, exported to HTML, with a sitemap.
+All of it in English and, below `/id`, in Indonesian, exported to HTML, with a sitemap.
 
 ### Parts of the framework
 
@@ -58,7 +58,7 @@ All of it in Indonesian and in English, exported to HTML, with a sitemap.
 
 ## The API
 
-Bun and SQLite. The content is in `api/seed/*.json`; edit it, restart the API, and build again.
+Bun and SQLite. The content is in `api/seed/*.json`; edit it, restart the API, and build again. The database is made and brought up to date when the API starts, and what people sent stays in it.
 
 | Address | Content |
 |---|---|
@@ -69,7 +69,7 @@ Bun and SQLite. The content is in `api/seed/*.json`; edit it, restart the API, a
 | `GET /api/test-drives/times?dealer=&model=&date=` | free times |
 | `POST /api/test-drives`, `POST /api/offers` | forms |
 
-Lists of texts accept `?locale=id` or `?locale=en`. Settings come from the environment: `API_PORT`, `API_DATABASE`, `API_ALLOWED_ORIGINS`. Behind a proxy, the limit on sending forms has to read the visitor's address from that proxy; it now uses the address of the direct connection.
+Texts are in English. With `?locale=id` they are in Indonesian. Settings come from the environment: `API_PORT`, `API_DATABASE`, `API_ALLOWED_ORIGINS`. Behind a proxy, the limit on sending forms has to read the visitor's address from that proxy; it now uses the address of the direct connection.
 
 To put the site online, set `VITE_API_URL` and `VITE_SITE_URL` in `web/.env` and add the address of the site to `API_ALLOWED_ORIGINS`.
 

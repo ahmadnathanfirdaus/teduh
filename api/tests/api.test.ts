@@ -1,5 +1,9 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
 import type { Database } from "bun:sqlite";
+import { mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { createOfferRepository } from "../src/contexts/offers/repository.ts";
 import { createTestDriveRepository } from "../src/contexts/test-drives/repository.ts";
 import { isBookableDate, todayInJakarta } from "../src/contexts/test-drives/schedule.ts";
 import { startServer } from "../src/server.ts";
@@ -31,7 +35,7 @@ const post = async (path: string, body: unknown) => {
 };
 const person = { name: "Ani", phone: "0812 5550 0123", email: "ani@example.test", consent: true };
 const drive = { ...person, model: "selasar", dealer: "semarang", date: "2026-06-09", time: "10:00" };
-const offer = { ...person, variant: "selasar-jauh", color: "lumut", dealer: "bandung", downPaymentPercent: 30, months: 36 };
+const offer = { ...person, variant: "selasar-jauh", color: "moss", dealer: "bandung", downPaymentPercent: 30, months: 36 };
 
 describe("content", () => {
   test("every list exists in both languages with the same slugs", async () => {
@@ -41,8 +45,14 @@ describe("content", () => {
       expect(en.body.map((x: any) => x.slug)).toEqual(id.body.map((x: any) => x.slug));
       expect(en.body[0]).not.toEqual(id.body[0]);
     }
-    const [id, en] = [await get("/api/company"), await get("/api/company?locale=en")];
+    const [id, en] = [await get("/api/company?locale=id"), await get("/api/company")];
     for (const part of ["about", "principles", "timeline"]) expect(en.body[part]).toHaveLength(id.body[part].length);
+  });
+
+  test("English is what people get who ask for no language, or for an unknown one", async () => {
+    const english = await get("/api/company?locale=en");
+    expect(await get("/api/company")).toEqual(english);
+    expect(await get("/api/company?locale=fr")).toEqual(english);
   });
 
   test("the numbers of a car fit together", async () => {
@@ -60,14 +70,14 @@ describe("content", () => {
   });
 
   test("a model has its colors, its variants, and a story", async () => {
-    const { body } = await get("/api/models/lumbung?locale=en");
+    const { body } = await get("/api/models/lumbung");
     expect(body.variants.map((v: any) => v.slug)).toEqual(["lumbung", "lumbung-empat-roda"]);
     expect(body.colors).toHaveLength(6);
     expect(body.story[0]).toMatchObject({ picture: "flood" });
   });
 
   test("article search matches the body and treats % literally", async () => {
-    expect((await get("/api/articles?query=loket")).body.map((a: any) => a.slug)).toEqual(["menyeberang-dengan-mobil-listrik"]);
+    expect((await get("/api/articles?query=ticket+office")).body.map((a: any) => a.slug)).toEqual(["taking-an-electric-car-on-the-ferry"]);
     expect((await get("/api/articles?query=%25")).body).toEqual([]);
   });
 
@@ -81,12 +91,12 @@ describe("test drives", () => {
   test("a booked time is gone for everybody else", async () => {
     const times = "/api/test-drives/times?dealer=semarang&model=selasar&date=2026-06-09";
     expect((await get(times)).body.times).toContain("10:00");
-    const answer = await post("/api/test-drives?locale=en", { ...drive, name: "  Budi  " });
+    const answer = await post("/api/test-drives?locale=id", { ...drive, name: "  Budi  " });
     expect(answer.status).toBe(201);
     expect(answer.body.code).toMatch(/^TD-[A-Z2-9]{6}$/);
     expect((await get(times)).body.times).not.toContain("10:00");
     expect(await post("/api/test-drives", drive)).toEqual({ status: 409, body: { error: "time_taken" } });
-    expect(createTestDriveRepository(db).latest(1)[0]).toMatchObject({ name: "Budi", locale: "en", code: answer.body.code });
+    expect(createTestDriveRepository(db).latest(1)[0]).toMatchObject({ name: "Budi", locale: "id", code: answer.body.code });
   });
 
   test("names every field that is wrong", async () => {
@@ -113,7 +123,7 @@ describe("test drives", () => {
 
 describe("offers", () => {
   test("takes a complete one and names what is wrong with others", async () => {
-    expect((await post("/api/offers", offer)).body.code).toMatch(/^PN-/);
+    expect((await post("/api/offers", offer)).body.code).toMatch(/^QT-[A-Z2-9]{6}$/);
     expect((await post("/api/offers", { ...offer, variant: "none", downPaymentPercent: 5, months: 13 })).body.fields)
       .toEqual({ variant: "invalid", downPaymentPercent: "invalid", months: "invalid" });
   });
@@ -124,6 +134,21 @@ describe("the server", () => {
     const before = createTestDriveRepository(db).latest(50).length;
     seedContent(db);
     expect(createTestDriveRepository(db).latest(50)).toHaveLength(before);
+  });
+
+  test("a database from before the English names keeps its offers, with the new name of the color", () => {
+    const folder = mkdtempSync(join(tmpdir(), "teduh-"));
+    const path = join(folder, "app.db");
+    const { consent: _, ...sent } = offer;
+    const before = openDatabase(path);
+    before.run("DELETE FROM schema_migrations WHERE name = '0003_english_colors.sql'");
+    createOfferRepository(before).save({ ...sent, locale: "id", color: "kunyit", code: "PN-ABC234", receivedAt: NOW.toISOString() });
+    before.close();
+    const after = openDatabase(path);
+    seedContent(after);
+    expect(createOfferRepository(after).latest(5)).toEqual([{ ...sent, locale: "id", color: "turmeric", code: "PN-ABC234", receivedAt: NOW.toISOString() }]);
+    after.close();
+    rmSync(folder, { recursive: true });
   });
 
   test("only the website may call it from a browser", async () => {

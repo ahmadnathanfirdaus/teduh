@@ -1,4 +1,57 @@
 {
+  "en": {
+    "name": "Teduh",
+    "tagline": "Electric cars for heat, rain, and traffic.",
+    "email": "hello@teduh.example",
+    "phone": "(024) 5550 0100",
+    "address": "Jl. Atap Rata 1, Kendal, Central Java",
+    "founded": 2019,
+    "about": [
+      "Every afternoon in the rainy season, hundreds of motorbikes stop under the overpasses. There is a word for it: berteduh, taking shelter. We build cars that bring that place along.",
+      "Most cars are designed for cold countries, then shipped here with a bigger air conditioner. We started from somewhere else: a sun directly overhead, rain that comes at three, alleys as wide as a food cart, and ferries."
+    ],
+    "principles": [
+      {
+        "title": "Shade first, cooling second",
+        "body": "Glass that stays out of the sun does not need cooling. That is why the roof reaches out, and why the air conditioner can be smaller."
+      },
+      {
+        "title": "Numbers you can check",
+        "body": "Next to the range from the lab, we give the range in the city with the air conditioning on."
+      },
+      {
+        "title": "Repairable anywhere",
+        "body": "The battery has twelve modules that can be replaced one at a time, at every dealer, including the one in Manado."
+      }
+    ],
+    "timeline": [
+      {
+        "year": "2019",
+        "title": "Started in Semarang",
+        "body": "Six people, and a used car with a new roof."
+      },
+      {
+        "year": "2022",
+        "title": "The first Selasar",
+        "body": "Sold from a single showroom in Semarang."
+      },
+      {
+        "year": "2024",
+        "title": "A factory in Kendal",
+        "body": "The first assembly line, for the Selasar and the Serambi."
+      },
+      {
+        "year": "2025",
+        "title": "The Lumbung crosses the sea",
+        "body": "Our first dealer outside Java opens in Makassar."
+      },
+      {
+        "year": "2026",
+        "title": "Payung",
+        "body": "Our fourth car, and the first under 250 million rupiah."
+      }
+    ]
+  },
   "id": {
     "name": "Teduh",
     "tagline": "Mobil listrik untuk panas, hujan, dan macet.",
@@ -49,59 +102,6 @@
         "year": "2026",
         "title": "Payung",
         "body": "Mobil keempat, dan yang pertama di bawah 250 juta rupiah."
-      }
-    ]
-  },
-  "en": {
-    "name": "Teduh",
-    "tagline": "Electric cars for heat, rain, and traffic.",
-    "email": "halo@teduh.example",
-    "phone": "(024) 5550 0100",
-    "address": "Jl. Atap Rata 1, Kendal, Central Java",
-    "founded": 2019,
-    "about": [
-      "On every afternoon of the rainy season, hundreds of motorbikes stop under the flyovers. People call it berteduh: taking shelter. We make cars that take this place along.",
-      "Most cars are drawn for cold countries and then sent here with a larger air conditioner. We started elsewhere: with a sun that stands straight above, rain that comes at three, lanes as wide as a food cart, and ferries."
-    ],
-    "principles": [
-      {
-        "title": "Shade first, then cooling",
-        "body": "Glass that gets no sun does not need to be cooled. So the roof reaches out, and the air conditioner can be smaller."
-      },
-      {
-        "title": "Numbers you can check",
-        "body": "Next to the range from the laboratory, we write the range in city traffic with the air conditioning on."
-      },
-      {
-        "title": "Repaired anywhere",
-        "body": "The battery has twelve parts that are replaced one by one, at every dealer, in Manado too."
-      }
-    ],
-    "timeline": [
-      {
-        "year": "2019",
-        "title": "A start in Semarang",
-        "body": "Six people, and a used car that got a new roof."
-      },
-      {
-        "year": "2022",
-        "title": "The first Selasar",
-        "body": "Sold from a single showroom in Semarang."
-      },
-      {
-        "year": "2024",
-        "title": "The works in Kendal",
-        "body": "The first assembly line, for Selasar and Serambi."
-      },
-      {
-        "year": "2025",
-        "title": "Lumbung goes overseas",
-        "body": "The first dealer outside of Java opens in Makassar."
-      },
-      {
-        "year": "2026",
-        "title": "Payung",
-        "body": "The fourth car, and the first below 250 million rupiah."
       }
     ]
   }

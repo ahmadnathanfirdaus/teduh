@@ -59,16 +59,16 @@ describe("RangeViewModel", () => {
 describe("NewsViewModel", () => {
   const article = (slug: string) => ({ slug }) as ArticleSummary;
   const all = [article("a"), article("b")];
-  const create = (search: ArticleRepository["search"]) => new NewsViewModel(all, { search, find: async () => null }, "id");
+  const create = (search: ArticleRepository["search"]) => new NewsViewModel(all, { search, find: async () => null }, "en");
 
   it("waits for typing to stop and only sends the last query", async () => {
     const search = vi.fn(async (q: string) => [article(q)]);
     const vm = create(search);
-    vm.search("f"); vm.search("fe"); vm.search("feri ");
+    vm.search("f"); vm.search("fe"); vm.search("ferry ");
     expect(vm.results.value.status).toBe("loading");
     await vi.advanceTimersByTimeAsync(300);
-    expect(search.mock.calls.map(([q]) => q)).toEqual(["feri"]);
-    expect(vm.results.value).toEqual({ status: "success", data: [article("feri")] });
+    expect(search.mock.calls.map(([q]) => q)).toEqual(["ferry"]);
+    expect(vm.results.value).toEqual({ status: "success", data: [article("ferry")] });
   });
 
   it("ignores a slow answer after the search is cleared", async () => {
@@ -84,7 +84,7 @@ describe("NewsViewModel", () => {
 describe("TestDriveViewModel", () => {
   const request: TestDriveRequest = { model: "selasar", dealer: "semarang", date: "2026-12-28", time: "10:00", name: "Ani", phone: "0812 5550 0123", email: "ani@example.test", consent: true, website: "" };
   const create = (result: TestDriveResult, freeTimes = vi.fn(async (_dealer: string, _model: string, _date: string) => ["09:00"])) =>
-    ({ freeTimes, vm: new TestDriveViewModel({ freeTimes, book: async () => result }, "id") });
+    ({ freeTimes, vm: new TestDriveViewModel({ freeTimes, book: async () => result }, "en") });
 
   it("asks for times only when everything is chosen, and shows the last answer", async () => {
     const freeTimes = vi.fn((_dealer: string, _model: string, date: string) => new Promise<string[]>((done) => setTimeout(() => done([date]), date === "2026-12-28" ? 500 : 10)));
@@ -116,9 +116,9 @@ describe("TestDriveViewModel", () => {
 
 describe("OfferViewModel", () => {
   it("adds the price of the color", () => {
-    const colors = [{ slug: "abu", priceIdr: 0 }, { slug: "bata", priceIdr: 6_000_000 }] as Color[];
-    const vm = new OfferViewModel({ send: async () => ({ outcome: "received", code: "PN-1" }) }, "id", cars, colors);
-    expect(vm.priceOf({ variant: "selasar", color: "bata" }) - vm.priceOf({ variant: "selasar", color: "abu" })).toBe(6_000_000);
+    const colors = [{ slug: "rain", priceIdr: 0 }, { slug: "brick", priceIdr: 6_000_000 }] as Color[];
+    const vm = new OfferViewModel({ send: async () => ({ outcome: "received", code: "QT-1" }) }, "en", cars, colors);
+    expect(vm.priceOf({ variant: "selasar", color: "brick" }) - vm.priceOf({ variant: "selasar", color: "rain" })).toBe(6_000_000);
     expect(vm.carOf("lumbung-empat-roda").slug).toBe("lumbung");
   });
 });
@@ -127,16 +127,16 @@ describe("repositories", () => {
   const answering = (status: number, body: unknown = {}) => createHttpClient({ baseUrl: "http://api.test", fetch: async () => Response.json(body, { status }) });
 
   it("translate HTTP answers into words", async () => {
-    const book = (status: number, body?: unknown) => createTestDriveApiRepository(answering(status, body)).book({} as never, "id");
+    const book = (status: number, body?: unknown) => createTestDriveApiRepository(answering(status, body)).book({} as never, "en");
     expect(await book(201, { code: "TD-1" })).toEqual({ outcome: "booked", code: "TD-1" });
     expect(await book(409)).toEqual({ outcome: "taken" });
     expect(await book(422, { fields: { email: "invalid" } })).toEqual({ outcome: "invalid", errors: { email: "invalid" } });
     expect(await book(429)).toEqual({ outcome: "too_many" });
-    expect(await createOfferApiRepository(answering(500)).send({} as never, "id")).toEqual({ outcome: "unavailable" });
+    expect(await createOfferApiRepository(answering(500)).send({} as never, "en")).toEqual({ outcome: "unavailable" });
   });
 
   it("say so when the server cannot be reached", async () => {
     const http = createHttpClient({ baseUrl: "http://api.test", fetch: async () => { throw new TypeError("cut off"); } });
-    expect(await createOfferApiRepository(http).send({} as never, "id")).toEqual({ outcome: "unavailable" });
+    expect(await createOfferApiRepository(http).send({} as never, "en")).toEqual({ outcome: "unavailable" });
   });
 });

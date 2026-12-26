@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import en from "../src/resources/values-en/strings.json";
-import id from "../src/resources/values/strings.json";
+import en from "../src/resources/values/strings.json";
+import id from "../src/resources/values-id/strings.json";
 
 const sources = import.meta.glob("../src/**/*.ts", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 
@@ -46,11 +46,11 @@ describe("strings.json", () => {
   it("has the same keys and placeholders in both languages", () => {
     const placeholders = (s: string) => (s.match(/%(\d+\$)?[sd]/g) ?? []).sort();
     expect(Object.keys(en)).toEqual(Object.keys(id));
-    for (const key of Object.keys(id) as (keyof typeof id)[]) expect([key, placeholders(en[key])]).toEqual([key, placeholders(id[key])]);
+    for (const key of Object.keys(en) as (keyof typeof en)[]) expect([key, placeholders(en[key])]).toEqual([key, placeholders(id[key])]);
   });
 
   it("has no unused keys", () => {
     const code = Object.values(sources).join("\n");
-    expect(Object.keys(id).filter((k) => !code.includes(`"${k}"`))).toEqual([]);
+    expect(Object.keys(en).filter((k) => !code.includes(`"${k}"`))).toEqual([]);
   });
 });

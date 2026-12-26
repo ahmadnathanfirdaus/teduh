@@ -1,79 +1,79 @@
 [
   {
-    "slug": "kunyit",
+    "slug": "turmeric",
     "hex": "#eda200",
     "priceIdr": 6000000,
     "texts": {
-      "id": {
-        "name": "Kunyit"
-      },
       "en": {
         "name": "Turmeric"
+      },
+      "id": {
+        "name": "Kunyit"
       }
     }
   },
   {
-    "slug": "kapur",
+    "slug": "chalk",
     "hex": "#dfe0dc",
     "priceIdr": 0,
     "texts": {
+      "en": {
+        "name": "Chalk white"
+      },
       "id": {
         "name": "Kapur"
-      },
-      "en": {
-        "name": "Lime white"
       }
     }
   },
   {
-    "slug": "abu",
+    "slug": "rain",
     "hex": "#7d8a90",
     "priceIdr": 0,
     "texts": {
+      "en": {
+        "name": "Rain gray"
+      },
       "id": {
         "name": "Abu Hujan"
-      },
-      "en": {
-        "name": "Rain grey"
       }
     }
   },
   {
-    "slug": "lumut",
+    "slug": "moss",
     "hex": "#36493a",
     "priceIdr": 0,
     "texts": {
-      "id": {
-        "name": "Lumut"
-      },
       "en": {
         "name": "Moss"
+      },
+      "id": {
+        "name": "Lumut"
       }
     }
   },
   {
-    "slug": "bata",
+    "slug": "brick",
     "hex": "#9a3a20",
     "priceIdr": 6000000,
     "texts": {
-      "id": {
-        "name": "Bata"
-      },
       "en": {
         "name": "Brick"
+      },
+      "id": {
+        "name": "Bata"
       }
     }
   },
   {
-    "slug": "arang",
+    "slug": "charcoal",
     "hex": "#15181a",
     "priceIdr": 0,
     "texts": {
-      "id": {
-        "name": "Arang"
-      },
       "en": {
         "name": "Charcoal"
+      },
+      "id": {
+        "name": "Arang"
       }
     }
   }
