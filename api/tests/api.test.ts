@@ -35,7 +35,7 @@ const post = async (path: string, body: unknown) => {
 };
 const person = { name: "Ani", phone: "0812 5550 0123", email: "ani@example.test", consent: true };
 const drive = { ...person, model: "selasar", dealer: "semarang", date: "2026-06-09", time: "10:00" };
-const offer = { ...person, variant: "selasar-jauh", color: "moss", dealer: "bandung", downPaymentPercent: 30, months: 36 };
+const offer = { ...person, variant: "selasar-long-range", color: "moss", dealer: "bandung", downPaymentPercent: 30, months: 36 };
 
 describe("content", () => {
   test("every list exists in both languages with the same slugs", async () => {
@@ -71,7 +71,7 @@ describe("content", () => {
 
   test("a model has its colors, its variants, and a story", async () => {
     const { body } = await get("/api/models/lumbung");
-    expect(body.variants.map((v: any) => v.slug)).toEqual(["lumbung", "lumbung-empat-roda"]);
+    expect(body.variants.map((v: any) => v.slug)).toEqual(["lumbung", "lumbung-awd"]);
     expect(body.colors).toHaveLength(6);
     expect(body.story[0]).toMatchObject({ picture: "flood" });
   });
@@ -136,17 +136,17 @@ describe("the server", () => {
     expect(createTestDriveRepository(db).latest(50)).toHaveLength(before);
   });
 
-  test("a database from before the English names keeps its offers, with the new name of the color", () => {
+  test("a database from before the English names keeps its offers, with the new names of the color and the version", () => {
     const folder = mkdtempSync(join(tmpdir(), "teduh-"));
     const path = join(folder, "app.db");
     const { consent: _, ...sent } = offer;
     const before = openDatabase(path);
-    before.run("DELETE FROM schema_migrations WHERE name = '0003_english_colors.sql'");
-    createOfferRepository(before).save({ ...sent, locale: "id", color: "kunyit", code: "PN-ABC234", receivedAt: NOW.toISOString() });
+    before.run("DELETE FROM schema_migrations WHERE name IN ('0003_english_colors.sql', '0004_english_versions.sql')");
+    createOfferRepository(before).save({ ...sent, locale: "id", color: "kunyit", variant: "selasar-jauh", code: "PN-ABC234", receivedAt: NOW.toISOString() });
     before.close();
     const after = openDatabase(path);
     seedContent(after);
-    expect(createOfferRepository(after).latest(5)).toEqual([{ ...sent, locale: "id", color: "turmeric", code: "PN-ABC234", receivedAt: NOW.toISOString() }]);
+    expect(createOfferRepository(after).latest(5)).toEqual([{ ...sent, locale: "id", color: "turmeric", variant: "selasar-long-range", code: "PN-ABC234", receivedAt: NOW.toISOString() }]);
     after.close();
     rmSync(folder, { recursive: true });
   });

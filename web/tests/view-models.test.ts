@@ -119,7 +119,7 @@ describe("OfferViewModel", () => {
     const colors = [{ slug: "rain", priceIdr: 0 }, { slug: "brick", priceIdr: 6_000_000 }] as Color[];
     const vm = new OfferViewModel({ send: async () => ({ outcome: "received", code: "QT-1" }) }, "en", cars, colors);
     expect(vm.priceOf({ variant: "selasar", color: "brick" }) - vm.priceOf({ variant: "selasar", color: "rain" })).toBe(6_000_000);
-    expect(vm.carOf("lumbung-empat-roda").slug).toBe("lumbung");
+    expect(vm.carOf("lumbung-awd").slug).toBe("lumbung");
   });
 });
 

@@ -124,16 +124,16 @@
         }
       },
       {
-        "slug": "selasar-jauh",
+        "slug": "selasar-long-range",
         "batteryKwh": 64,
         "rangeKm": 475,
         "priceIdr": 449000000,
         "texts": {
           "en": {
-            "name": "Selasar Jauh"
+            "name": "Selasar Long Range"
           },
           "id": {
-            "name": "Selasar Jauh"
+            "name": "Selasar Long Range"
           }
         }
       }
@@ -222,16 +222,16 @@
         }
       },
       {
-        "slug": "serambi-enam",
+        "slug": "serambi-six",
         "batteryKwh": 68,
         "rangeKm": 430,
         "priceIdr": 579000000,
         "texts": {
           "en": {
-            "name": "Serambi Enam"
+            "name": "Serambi Six"
           },
           "id": {
-            "name": "Serambi Enam"
+            "name": "Serambi Six"
           }
         }
       }
@@ -320,16 +320,16 @@
         }
       },
       {
-        "slug": "lumbung-empat-roda",
+        "slug": "lumbung-awd",
         "batteryKwh": 78,
         "rangeKm": 410,
         "priceIdr": 698000000,
         "texts": {
           "en": {
-            "name": "Lumbung Empat Roda"
+            "name": "Lumbung AWD"
           },
           "id": {
-            "name": "Lumbung Empat Roda"
+            "name": "Lumbung AWD"
           }
         }
       }
