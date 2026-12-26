@@ -21,6 +21,13 @@ bun run typecheck
 
 `build` needs the API, because the content comes from there. It is started automatically when it is not running. Some tests look at the exported pages, so run them after a build; without one they are skipped.
 
+With Docker you need neither Bun nor the framework, which then comes from npm:
+
+```bash
+docker compose up --build     # website on :8202, API on :8790
+docker compose exec api bun scripts/list-bookings.ts
+```
+
 `bun run bookings` lists the test drives and offers that were sent. They are not available over HTTP on purpose.
 
 ## What it shows
