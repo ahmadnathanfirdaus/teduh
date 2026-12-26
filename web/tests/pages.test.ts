@@ -11,13 +11,14 @@ const files = existsSync(DIST)
   ? readdirSync(DIST, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".html"))
   : [];
 const isIndonesian = (file: string) => file.startsWith("id/");
+const isMissingPage = (file: string) => file.endsWith("404.html");
 const body = (html: string) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "");
 
 describe.skipIf(!files.length)("the exported pages", () => {
   it("exist in both languages", () => {
-    const english = files.filter((f) => !isIndonesian(f) && f !== "404.html");
+    const english = files.filter((f) => !isIndonesian(f) && !isMissingPage(f));
     expect(english.length).toBeGreaterThan(15);
-    expect(files.filter(isIndonesian).map((f) => f.slice(3)).sort()).toEqual(english.sort());
+    expect(files.filter((f) => isIndonesian(f) && !isMissingPage(f)).map((f) => f.slice(3)).sort()).toEqual(english.sort());
   });
 
   it("say on every page that the company does not exist", () => {
@@ -30,7 +31,7 @@ describe.skipIf(!files.length)("the exported pages", () => {
       const html = read(file);
       expect([file, body(html).match(/<h1[\s>]/g)?.length]).toEqual([file, 1]);
       expect(html).toContain(`<html lang="${isIndonesian(file) ? "id" : "en"}"`);
-      if (file !== "404.html") expect(html).toMatch(/<meta name="description" content="[^"]{20,}/);
+      if (!isMissingPage(file)) expect(html).toMatch(/<meta name="description" content="[^"]{20,}/);
       titles.add(`${isIndonesian(file)}${/<title>([^<]+)/.exec(html)?.[1]}`);
     }
     expect(titles.size).toBe(files.length);
@@ -59,7 +60,7 @@ describe.skipIf(!files.length)("the exported pages", () => {
     expect(read("models/lumbung/index.html")).toMatch(/"@type":"Car"/);
     expect(read("news/how-deep-is-too-deep/index.html")).toMatch(/"@type":"NewsArticle"/);
     const sitemap = readFileSync(join(DIST, "sitemap.xml"), "utf8");
-    expect(sitemap.match(/<loc>/g)!.length).toBe(files.length - 1);
+    expect(sitemap.match(/<loc>/g)!.length).toBe(files.filter((f) => !isMissingPage(f)).length);
   });
 
   it("name English as the language for everybody else", () => {
