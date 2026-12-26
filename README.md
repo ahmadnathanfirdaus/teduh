@@ -89,3 +89,7 @@ The cars were modeled in Python for this project and rendered with Cycles, the r
 The map in `web/src/presentation/dealers/indonesia.ts` was drawn by hand and is not exact.
 
 The typeface is [Gantari](https://github.com/Lafontype/Gantari) by Lafontype, a type foundry from Indonesia, under the [SIL Open Font License 1.1](https://openfontlicense.org). It comes from the package `@fontsource-variable/gantari` and is served from the site itself.
+
+## License
+
+Copyright 2026 Ahmad Nathan Firdaus. The code, texts, and pictures are under the [Apache License 2.0](LICENSE), so you may use parts of them in projects of your own. The typeface Gantari has its own license, as said above.
