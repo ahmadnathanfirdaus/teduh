@@ -1,12 +1,10 @@
-# Version 0.2.0 of the framework needs Node for a build, also when Bun starts it.
-FROM node:24-alpine AS build
-COPY --from=oven/bun:1.3.12-alpine /usr/local/bin/bun /usr/local/bin/
+FROM oven/bun:1.3.12-alpine AS build
 WORKDIR /app
 COPY package.json bun.lock ./
 COPY api/package.json api/
 COPY web/package.json web/
 # The project links the framework from a folder next to it. The image takes it from npm.
-RUN sed -i 's/"link:compose-typescript"/"^0.2.0"/' web/package.json && bun install
+RUN sed -i 's/"link:compose-typescript"/"^0.2.1"/' web/package.json && bun install
 COPY . .
 # COPY brought the original back. Only its line about the framework differs, and that is installed.
 # The build starts the API by itself, because the pages are filled from it.
