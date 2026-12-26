@@ -2,6 +2,8 @@
 
 The website of an electric car maker from Indonesia, built with [compose-typescript](https://github.com/ahmadnathanfirdaus/compose-typescript).
 
+![The first page: a yellow car under a bridge in heavy rain, and the words "Shelter that moves."](docs/pictures/home.webp)
+
 **This is a sample project. The company Teduh does not exist.** Its cars, prices, addresses, phone numbers, and people are made up. The forms only write to the database of this project, and every page says so.
 
 *Teduh* means sheltered from sun and rain. The cars have a roof that reaches out over their windows, like the eave of a Javanese house. The design of the site takes that up: a thick line that is wider than what is below it.
