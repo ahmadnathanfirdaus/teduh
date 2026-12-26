@@ -1,0 +1,21 @@
+{
+  "name": "teduh-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/gantari": "^6.0.0",
+    "compose-typescript": "link:compose-typescript"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "happy-dom": "^21.0.4",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
