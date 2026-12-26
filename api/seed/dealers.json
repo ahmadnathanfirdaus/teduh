@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "jakarta-selatan",
+    "city": "Jakarta Selatan",
+    "address": "Jl. Tritisan Raya 8",
+    "phone": "(021) 5550 0108",
+    "latitude": -6.26,
+    "longitude": 106.81,
+    "fastChargingKw": 120
+  },
+  {
+    "slug": "tangerang",
+    "city": "Tangerang",
+    "address": "Jl. Genteng Baja 21",
+    "phone": "(021) 5550 0121",
+    "latitude": -6.18,
+    "longitude": 106.63,
+    "fastChargingKw": 60
+  },
+  {
+    "slug": "bandung",
+    "city": "Bandung",
+    "address": "Jl. Cucuran Atap 3",
+    "phone": "(022) 5550 0103",
+    "latitude": -6.91,
+    "longitude": 107.61,
+    "fastChargingKw": 120
+  },
+  {
+    "slug": "semarang",
+    "city": "Semarang",
+    "address": "Jl. Pelimbahan 45",
+    "phone": "(024) 5550 0145",
+    "latitude": -6.99,
+    "longitude": 110.42,
+    "fastChargingKw": 120
+  },
+  {
+    "slug": "yogyakarta",
+    "city": "Yogyakarta",
+    "address": "Jl. Emper Lor 12",
+    "phone": "(0274) 555 0112",
+    "latitude": -7.8,
+    "longitude": 110.37,
+    "fastChargingKw": 60
+  },
+  {
+    "slug": "surabaya",
+    "city": "Surabaya",
+    "address": "Jl. Talang Air 77",
+    "phone": "(031) 5550 0177",
+    "latitude": -7.26,
+    "longitude": 112.75,
+    "fastChargingKw": 120
+  },
+  {
+    "slug": "denpasar",
+    "city": "Denpasar",
+    "address": "Jl. Balai Bengong 5",
+    "phone": "(0361) 555 0105",
+    "latitude": -8.67,
+    "longitude": 115.22,
+    "fastChargingKw": 60
+  },
+  {
+    "slug": "medan",
+    "city": "Medan",
+    "address": "Jl. Beranda 19",
+    "phone": "(061) 5550 0119",
+    "latitude": 3.59,
+    "longitude": 98.67,
+    "fastChargingKw": 60
+  },
+  {
+    "slug": "palembang",
+    "city": "Palembang",
+    "address": "Jl. Rumah Limas 30",
+    "phone": "(0711) 555 0130",
+    "latitude": -2.98,
+    "longitude": 104.76,
+    "fastChargingKw": 60
+  },
+  {
+    "slug": "balikpapan",
+    "city": "Balikpapan",
+    "address": "Jl. Ulin 14",
+    "phone": "(0542) 555 0114",
+    "latitude": -1.24,
+    "longitude": 116.85,
+    "fastChargingKw": 60
+  },
+  {
+    "slug": "makassar",
+    "city": "Makassar",
+    "address": "Jl. Layar Teduh 2",
+    "phone": "(0411) 555 0102",
+    "latitude": -5.15,
+    "longitude": 119.43,
+    "fastChargingKw": 120
+  },
+  {
+    "slug": "manado",
+    "city": "Manado",
+    "address": "Jl. Kanopi 9",
+    "phone": "(0431) 555 0109",
+    "latitude": 1.47,
+    "longitude": 124.84,
+    "fastChargingKw": 0
+  }
+]

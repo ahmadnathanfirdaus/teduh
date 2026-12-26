@@ -1,0 +1,380 @@
+[
+  {
+    "slug": "payung",
+    "body": "city",
+    "facts": {
+      "seats": 4,
+      "lengthMm": 3598,
+      "widthMm": 1580,
+      "heightMm": 1604,
+      "wheelbaseMm": 2450,
+      "clearanceMm": 185,
+      "wadingMm": 450,
+      "turningCircleM": 8.8,
+      "eaveMm": 52,
+      "powerKw": 60,
+      "torqueNm": 150,
+      "accelerationS": 12.4,
+      "topSpeedKmh": 135,
+      "acKw": 6.6,
+      "dcKw": 60,
+      "dcMinutes": 30,
+      "coolingKw": 0.8,
+      "weightKg": 1090,
+      "luggageL": 230,
+      "launchColor": "abu"
+    },
+    "variants": [
+      {
+        "slug": "payung",
+        "batteryKwh": 31.5,
+        "rangeKm": 245,
+        "priceIdr": 239000000,
+        "texts": {
+          "id": {
+            "name": "Payung"
+          },
+          "en": {
+            "name": "Payung"
+          }
+        }
+      }
+    ],
+    "texts": {
+      "id": {
+        "name": "Payung",
+        "meaning": "payung, yang dibawa ke mana-mana",
+        "tagline": "Muat di gang. Kering di hujan.",
+        "intro": "Mobil terkecil kami. Lebarnya 158 sentimeter, jadi masih tersisa ruang untuk motor yang datang dari depan.",
+        "story": [
+          {
+            "title": "Lebar 158 sentimeter",
+            "body": "Kami mengukur jalan kampung di Semarang, Bandung, dan Jakarta sebelum menggambar garis pertama. Gang yang dilewati gerobak bisa dilewati Payung, dengan spion terbuka.",
+            "picture": "lane",
+            "alt": "Payung putih di gang sempit pada malam hari, lampu rumah menyala di kedua sisi"
+          },
+          {
+            "title": "Putar balik sekali jadi",
+            "body": "Roda depannya berbelok lebih dalam karena tidak ada mesin di antaranya. Lingkaran putarnya 8,8 meter: cukup di jalan dua lajur tanpa mundur.",
+            "picture": "turn",
+            "alt": "Payung putih dari atas di studio gelap, roda depannya berbelok penuh di atas garis kuning berbentuk lingkaran"
+          }
+        ]
+      },
+      "en": {
+        "name": "Payung",
+        "meaning": "umbrella, the thing you take everywhere",
+        "tagline": "Fits the lane. Stays dry in the rain.",
+        "intro": "Our smallest car. It is 158 centimetres wide, which leaves room for the motorbike coming the other way.",
+        "story": [
+          {
+            "title": "158 centimetres wide",
+            "body": "We measured village lanes in Semarang, Bandung, and Jakarta before we drew the first line. Where a food cart gets through, Payung gets through, with its mirrors out.",
+            "picture": "lane",
+            "alt": "A white Payung in a narrow lane at night, house lamps lit on both sides"
+          },
+          {
+            "title": "One turn is enough",
+            "body": "With no engine between them, the front wheels turn further in. The turning circle is 8.8 metres: enough for a two-lane road without reversing.",
+            "picture": "turn",
+            "alt": "A white Payung from above in a dark studio, its front wheels fully turned on a yellow circle"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "selasar",
+    "body": "crossover",
+    "facts": {
+      "seats": 5,
+      "lengthMm": 4200,
+      "widthMm": 1794,
+      "heightMm": 1528,
+      "wheelbaseMm": 2660,
+      "clearanceMm": 190,
+      "wadingMm": 500,
+      "turningCircleM": 10.2,
+      "eaveMm": 52,
+      "powerKw": 115,
+      "torqueNm": 260,
+      "accelerationS": 8.2,
+      "topSpeedKmh": 165,
+      "acKw": 7.4,
+      "dcKw": 110,
+      "dcMinutes": 28,
+      "coolingKw": 1.0,
+      "weightKg": 1540,
+      "luggageL": 390,
+      "launchColor": "kunyit"
+    },
+    "variants": [
+      {
+        "slug": "selasar",
+        "batteryKwh": 51,
+        "rangeKm": 385,
+        "priceIdr": 398000000,
+        "texts": {
+          "id": {
+            "name": "Selasar"
+          },
+          "en": {
+            "name": "Selasar"
+          }
+        }
+      },
+      {
+        "slug": "selasar-jauh",
+        "batteryKwh": 64,
+        "rangeKm": 475,
+        "priceIdr": 449000000,
+        "texts": {
+          "id": {
+            "name": "Selasar Jauh"
+          },
+          "en": {
+            "name": "Selasar Jauh"
+          }
+        }
+      }
+    ],
+    "texts": {
+      "id": {
+        "name": "Selasar",
+        "meaning": "selasar, lorong beratap di samping rumah",
+        "tagline": "Tempat berteduh yang bisa jalan.",
+        "intro": "Lima kursi, 385 kilometer, dan atap yang lebih lebar dari kacanya. Mobil yang kami buat pertama kali, dan masih yang paling sering kami bawa pulang.",
+        "story": [
+          {
+            "title": "Atap yang menaungi kaca",
+            "body": "Pinggir atapnya menjorok 5 sentimeter, seperti tritisan rumah Jawa. Kaca samping bisa terbuka dua jari saat hujan. Jam dua belas siang, bayangannya jatuh tepat di tepi kaca.",
+            "picture": "eave",
+            "alt": "Pinggir atap kuning dari dekat, tetes hujan menggantung sebelum jatuh"
+          },
+          {
+            "title": "Tetap terang di bawah jembatan",
+            "body": "Garis lampu depannya terlihat dari 200 meter di tengah hujan. Delapan tetes di bawahnya ikut menyala saat Anda berbelok.",
+            "picture": "shelter",
+            "alt": "Selasar kuning berteduh di bawah jalan layang, hujan deras dan gedung kota di belakangnya"
+          }
+        ]
+      },
+      "en": {
+        "name": "Selasar",
+        "meaning": "the roofed passage along a house",
+        "tagline": "Shelter that moves.",
+        "intro": "Five seats, 385 kilometres, and a roof wider than its glass. It is the first car we made, and still the one we most often take home.",
+        "story": [
+          {
+            "title": "A roof that shades the glass",
+            "body": "The edge of the roof reaches out by 5 centimetres, like the eave of a Javanese house. The side windows can stay open by two fingers in the rain. At noon, its shadow ends right at the edge of the glass.",
+            "picture": "eave",
+            "alt": "The edge of a yellow roof from close by, raindrops hanging before they fall"
+          },
+          {
+            "title": "Seen from under the bridge",
+            "body": "In heavy rain, the line of the front lamp is visible from 200 metres. The eight drops below it light up when you turn.",
+            "picture": "shelter",
+            "alt": "A yellow Selasar sheltering under a flyover, with heavy rain and the towers of the city behind it"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "serambi",
+    "body": "family",
+    "facts": {
+      "seats": 7,
+      "lengthMm": 4685,
+      "widthMm": 1842,
+      "heightMm": 1692,
+      "wheelbaseMm": 2930,
+      "clearanceMm": 185,
+      "wadingMm": 500,
+      "turningCircleM": 11.0,
+      "eaveMm": 56,
+      "powerKw": 150,
+      "torqueNm": 330,
+      "accelerationS": 8.9,
+      "topSpeedKmh": 170,
+      "acKw": 11,
+      "dcKw": 140,
+      "dcMinutes": 29,
+      "coolingKw": 1.5,
+      "weightKg": 1960,
+      "luggageL": 260,
+      "launchColor": "lumut"
+    },
+    "variants": [
+      {
+        "slug": "serambi",
+        "batteryKwh": 68,
+        "rangeKm": 430,
+        "priceIdr": 549000000,
+        "texts": {
+          "id": {
+            "name": "Serambi"
+          },
+          "en": {
+            "name": "Serambi"
+          }
+        }
+      },
+      {
+        "slug": "serambi-enam",
+        "batteryKwh": 68,
+        "rangeKm": 430,
+        "priceIdr": 579000000,
+        "texts": {
+          "id": {
+            "name": "Serambi Enam"
+          },
+          "en": {
+            "name": "Serambi Enam"
+          }
+        }
+      }
+    ],
+    "texts": {
+      "id": {
+        "name": "Serambi",
+        "meaning": "serambi, tempat semua orang duduk",
+        "tagline": "Tujuh kursi. Semuanya dapat angin.",
+        "intro": "Untuk mudik, antar jemput, dan arisan. Ketiga baris punya saluran udara sendiri, dan baris ketiga cukup untuk orang dewasa.",
+        "story": [
+          {
+            "title": "Tetap sejuk saat diparkir",
+            "body": "Baterainya menjalankan pendingin tanpa menyalakan apa pun yang berasap. Nyalakan dari ponsel sepuluh menit sebelum berangkat, dan setirnya sudah bisa dipegang.",
+            "picture": "noon",
+            "alt": "Serambi putih di depan tembok kapur pada siang hari yang terik, atapnya membayangi kaca"
+          },
+          {
+            "title": "Isi di rumah, malam hari",
+            "body": "Dari kosong sampai penuh 6,8 jam dengan pengisi dinding 11 kW. Untuk pemakaian harian 40 kilometer, colokan biasa pun cukup semalam.",
+            "picture": "charge",
+            "alt": "Serambi hijau diisi daya di bawah garasi kayu saat gerimis"
+          }
+        ]
+      },
+      "en": {
+        "name": "Serambi",
+        "meaning": "the veranda, where everybody sits",
+        "tagline": "Seven seats, and a breeze for each.",
+        "intro": "For the long way home, the school run, and the whole family at once. All three rows have air vents of their own, and the third is large enough for adults.",
+        "story": [
+          {
+            "title": "Cool while it is parked",
+            "body": "The battery runs the air conditioning without starting anything that smokes. Turn it on from your phone ten minutes before you leave, and you can touch the steering wheel.",
+            "picture": "noon",
+            "alt": "A white Serambi in front of a lime wall at noon, its roof throwing shade on the glass"
+          },
+          {
+            "title": "Charge at home, at night",
+            "body": "From empty to full takes 6.8 hours with an 11 kW wall charger. For 40 kilometres a day, an ordinary socket is enough overnight.",
+            "picture": "charge",
+            "alt": "A green Serambi charging under a wooden carport in light rain"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "slug": "lumbung",
+    "body": "utility",
+    "facts": {
+      "seats": 5,
+      "lengthMm": 4589,
+      "widthMm": 1902,
+      "heightMm": 1724,
+      "wheelbaseMm": 2820,
+      "clearanceMm": 250,
+      "wadingMm": 700,
+      "turningCircleM": 11.4,
+      "eaveMm": 62,
+      "powerKw": 170,
+      "torqueNm": 350,
+      "accelerationS": 8.6,
+      "topSpeedKmh": 170,
+      "acKw": 11,
+      "dcKw": 150,
+      "dcMinutes": 30,
+      "coolingKw": 1.3,
+      "weightKg": 2080,
+      "luggageL": 620,
+      "launchColor": "bata"
+    },
+    "variants": [
+      {
+        "slug": "lumbung",
+        "batteryKwh": 78,
+        "rangeKm": 440,
+        "priceIdr": 639000000,
+        "texts": {
+          "id": {
+            "name": "Lumbung"
+          },
+          "en": {
+            "name": "Lumbung"
+          }
+        }
+      },
+      {
+        "slug": "lumbung-empat-roda",
+        "batteryKwh": 78,
+        "rangeKm": 410,
+        "priceIdr": 698000000,
+        "texts": {
+          "id": {
+            "name": "Lumbung Empat Roda"
+          },
+          "en": {
+            "name": "Lumbung Empat Roda"
+          }
+        }
+      }
+    ],
+    "texts": {
+      "id": {
+        "name": "Lumbung",
+        "meaning": "lumbung, tempat menyimpan hasil panen",
+        "tagline": "Untuk jalan yang belum selesai.",
+        "intro": "Jarak ke tanah 25 sentimeter, bagasi 620 liter, dan stopkontak rumah di bagian belakang. Untuk kebun, dermaga, dan pulau seberang.",
+        "story": [
+          {
+            "title": "Genangan sampai 70 sentimeter",
+            "body": "Baterai dan motornya tertutup rapat, dan udara tidak perlu masuk dari depan. Pelan saja, dan berbaliklah kalau dasar jalannya tidak terlihat.",
+            "picture": "flood",
+            "alt": "Lumbung merah bata melewati jalan yang tergenang saat hujan"
+          },
+          {
+            "title": "Listrik untuk seberang pulau",
+            "body": "Stopkontak di belakang memberi 3,6 kW: cukup untuk kotak ikan berpendingin, bor, atau lampu satu rumah selama dua malam.",
+            "picture": "ferry",
+            "alt": "Lumbung abu-abu di geladak kapal feri saat senja, pulau di cakrawala"
+          }
+        ]
+      },
+      "en": {
+        "name": "Lumbung",
+        "meaning": "the barn that keeps the harvest",
+        "tagline": "For roads that are not finished yet.",
+        "intro": "25 centimetres above the ground, 620 litres of luggage, and a household socket at the back. For the plantation, the pier, and the island on the other side.",
+        "story": [
+          {
+            "title": "Through 70 centimetres of water",
+            "body": "The battery and the motor are sealed, and no air has to come in at the front. Go slowly, and turn around when you cannot see the road.",
+            "picture": "flood",
+            "alt": "A brick red Lumbung driving through a flooded street in the rain"
+          },
+          {
+            "title": "Power for the other island",
+            "body": "The socket at the back gives 3.6 kW: enough for a cooled fish box, a drill, or the lamps of a house for two nights.",
+            "picture": "ferry",
+            "alt": "A grey Lumbung on the deck of a ferry at dusk, an island on the horizon"
+          }
+        ]
+      }
+    }
+  }
+]

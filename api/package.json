@@ -1,0 +1,14 @@
+{
+  "name": "teduh-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/main.ts",
+    "start": "bun src/main.ts",
+    "bookings": "bun scripts/list-bookings.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0"
+  }
+}

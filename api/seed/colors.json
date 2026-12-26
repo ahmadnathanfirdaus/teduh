@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "kunyit",
+    "hex": "#eda200",
+    "priceIdr": 6000000,
+    "texts": {
+      "id": {
+        "name": "Kunyit"
+      },
+      "en": {
+        "name": "Turmeric"
+      }
+    }
+  },
+  {
+    "slug": "kapur",
+    "hex": "#dfe0dc",
+    "priceIdr": 0,
+    "texts": {
+      "id": {
+        "name": "Kapur"
+      },
+      "en": {
+        "name": "Lime white"
+      }
+    }
+  },
+  {
+    "slug": "abu",
+    "hex": "#7d8a90",
+    "priceIdr": 0,
+    "texts": {
+      "id": {
+        "name": "Abu Hujan"
+      },
+      "en": {
+        "name": "Rain grey"
+      }
+    }
+  },
+  {
+    "slug": "lumut",
+    "hex": "#36493a",
+    "priceIdr": 0,
+    "texts": {
+      "id": {
+        "name": "Lumut"
+      },
+      "en": {
+        "name": "Moss"
+      }
+    }
+  },
+  {
+    "slug": "bata",
+    "hex": "#9a3a20",
+    "priceIdr": 6000000,
+    "texts": {
+      "id": {
+        "name": "Bata"
+      },
+      "en": {
+        "name": "Brick"
+      }
+    }
+  },
+  {
+    "slug": "arang",
+    "hex": "#15181a",
+    "priceIdr": 0,
+    "texts": {
+      "id": {
+        "name": "Arang"
+      },
+      "en": {
+        "name": "Charcoal"
+      }
+    }
+  }
+]
