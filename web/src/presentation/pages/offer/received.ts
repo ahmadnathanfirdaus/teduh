@@ -11,6 +11,8 @@ import { Modifier } from "../../theme/modifier.ts";
 import { theme } from "../../theme/theme.ts";
 
 export const rendering = "server";
+/** Only for whoever has just sent something. */
+export const sitemap = false;
 
 export const load = async ({ locale, signal, request }: ServerLoadContext) => {
   const received = readReceived(new URL(request.url).searchParams) ?? redirect("/offer");
