@@ -23,12 +23,12 @@ import { createRateLimit } from "./shared/http/rate-limit.ts";
 const MAX_BODY_BYTES = 32 * 1024;
 const TEN_MINUTES = 10 * 60 * 1000;
 
-interface Options extends Pick<Config, "port" | "allowedOrigins"> {
+interface Options extends Pick<Config, "port" | "allowedOrigins">, Partial<Pick<Config, "secret">> {
   now?: () => Date;
 }
 
 /** Wires every context together and starts listening. */
-export const startServer = (db: Database, { port, allowedOrigins, now = () => new Date() }: Options) => {
+export const startServer = (db: Database, { port, allowedOrigins, secret = null, now = () => new Date() }: Options) => {
   const cars = createCarService(createCarRepository(db));
   const dealers = createDealerRepository(db);
   const health: Routes = { "GET /health": () => ({ status: "ok" }) };
@@ -54,7 +54,7 @@ export const startServer = (db: Database, { port, allowedOrigins, now = () => ne
   return Bun.serve({
     port,
     maxRequestBodySize: MAX_BODY_BYTES,
-    routes: toBunRoutes(contexts, allowedOrigins) as Bun.Serve.Routes<undefined, string>,
+    routes: toBunRoutes(contexts, allowedOrigins, secret) as Bun.Serve.Routes<undefined, string>,
     fetch: (request) => {
       const headers = corsHeaders(request.headers.get("Origin"), allowedOrigins);
       if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });

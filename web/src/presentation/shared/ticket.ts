@@ -3,14 +3,15 @@ import { QrCode } from "compose-typescript/qr";
 import { stringResource } from "../../resources/strings.ts";
 import { Modifier, useEaveCss } from "../theme/modifier.ts";
 import { theme } from "../theme/theme.ts";
-import { ActionButton } from "./action.ts";
+import { ActionButton, ActionLink } from "./action.ts";
 
 export interface TicketProps {
   title: string;
   text: string;
   code: string;
   lines: { label: string; value: string }[];
-  again: { label: string; onClick: () => void };
+  /** Back to an empty form: a page, or something to do on this one. */
+  again: { label: string } & ({ href: string } | { onClick: () => void });
 }
 /** What people get after sending a form: a code to show at the counter, for eyes and for cameras. */
 export const Ticket = ({ title, text, code, lines, again }: TicketProps) => {
@@ -34,7 +35,8 @@ export const Ticket = ({ title, text, code, lines, again }: TicketProps) => {
             }));
           }
         });
-        ActionButton(again.label, { kind: "other", onClick: again.onClick });
+        if ("href" in again) ActionLink(again.label, { kind: "other", href: again.href });
+        else ActionButton(again.label, { kind: "other", onClick: again.onClick });
       });
       Column({ modifier: Modifier.css({ gap: "14px" }) }, () => {
         QrCode({ text: ["TEDUH", code, ...lines.map((l) => l.value)].join("\n"), contentDescription: stringResource("ticket_qr", code), modifier: Modifier.fillMaxWidth().widthIn({ max: 260 }) });

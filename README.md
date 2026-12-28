@@ -43,10 +43,10 @@ docker compose exec api bun scripts/list-bookings.ts
 | `/electric` | A calculator for the range with the air conditioning on, and for charging at home |
 | `/dealers` | A map without a map service |
 | `/test-drive` | A form in four steps, with free times from the API |
-| `/offer` | Monthly payments, worked out while people choose |
+| `/offer` | Monthly payments, worked out while people choose. The page takes the form itself, so it can be sent without JavaScript |
 | `/news` | Search on the server, articles |
 
-All of it in English and, below `/id`, in Indonesian, exported to HTML, with a sitemap.
+All of it in English and, below `/id`, in Indonesian. Everything is exported to HTML, with a sitemap, except `/offer`, which is made for every request.
 
 ### Parts of the framework
 
@@ -56,7 +56,9 @@ All of it in English and, below `/id`, in Indonesian, exported to HTML, with a s
 | Font files with `?font` | `theme.ts`: nothing jumps when the typeface arrives |
 | Basic components | Buttons, radio buttons with a look of their own, the menu on phones |
 | Compose UI with a theme of its own | Fields, selects, tables, sliders, the calendar |
-| `rememberFormState` | `/test-drive` and `/offer`, with errors from the API |
+| `rememberFormState` | `/test-drive`, with errors from the API |
+| `formAction`, `rememberPageForm` | `/offer`: the page and the server check the same rules |
+| `createServer`, `contentSecurityPolicy` | `web/src/server.ts` |
 | `Stepper`, `SearchableSelect`, `DatePicker` | `/test-drive` |
 | `QrCode` | The ticket after sending a form |
 | `Breadcrumbs`, `Timeline`, `NumberStepper` | Page heads, `/about`, `/electric` |

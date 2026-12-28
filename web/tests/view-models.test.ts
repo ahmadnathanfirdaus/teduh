@@ -11,6 +11,8 @@ import { RangeViewModel } from "../src/presentation/electric/range-view-model.ts
 import { ModelsViewModel } from "../src/presentation/models/models-view-model.ts";
 import { NewsViewModel } from "../src/presentation/news/news-view-model.ts";
 import { OfferViewModel } from "../src/presentation/offer/offer-view-model.ts";
+import { addressOf, readReceived } from "../src/presentation/offer/received-offer.ts";
+import { NOBODY } from "../src/presentation/shared/person-rules.ts";
 import { TestDriveViewModel } from "../src/presentation/test-drive/test-drive-view-model.ts";
 
 const cars = seed as unknown as CarSummary[];
@@ -117,9 +119,22 @@ describe("TestDriveViewModel", () => {
 describe("OfferViewModel", () => {
   it("adds the price of the color", () => {
     const colors = [{ slug: "rain", priceIdr: 0 }, { slug: "brick", priceIdr: 6_000_000 }] as Color[];
-    const vm = new OfferViewModel({ send: async () => ({ outcome: "received", code: "QT-1" }) }, "en", cars, colors);
+    const vm = new OfferViewModel(cars, colors);
     expect(vm.priceOf({ variant: "selasar", color: "brick" }) - vm.priceOf({ variant: "selasar", color: "rain" })).toBe(6_000_000);
     expect(vm.carOf("lumbung-awd").slug).toBe("lumbung");
+  });
+});
+
+describe("the ticket of an offer", () => {
+  it("says in its address what was asked for, but not by whom", () => {
+    const offer = { ...NOBODY, name: "Ana", phone: "0812", email: "ana@example.com", variant: "selasar", color: "rain", dealer: "bandung", downPaymentPercent: 30, months: 36, code: "QT-ABC234" };
+    const address = addressOf(offer);
+    expect(address).not.toMatch(/Ana|0812|example/);
+    expect(readReceived(new URL(address, "https://teduh.test").searchParams)).toEqual({ code: "QT-ABC234", variant: "selasar", color: "rain", dealer: "bandung", downPaymentPercent: 30, months: 36 });
+  });
+  it("needs a code", () => {
+    expect(readReceived(new URLSearchParams())).toBeNull();
+    expect(readReceived(new URLSearchParams({ code: "<b>x</b>" }))).toBeNull();
   });
 });
 

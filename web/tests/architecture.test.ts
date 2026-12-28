@@ -25,12 +25,12 @@ describe("layers", () => {
   });
 
   it("presentation never touches data directly", () => {
-    const isAllowed = (t: string) => ["presentation", "domain", "resources", "di"].includes(t) || t.startsWith("compose-typescript") || t.startsWith("@fontsource-variable/gantari/");
+    const isAllowed = (t: string) => ["presentation", "domain", "resources", "di", "server"].includes(t) || t.startsWith("compose-typescript") || t.startsWith("@fontsource-variable/gantari/");
     expect(violations("presentation", isAllowed)).toEqual([]);
   });
 
-  it("only pages reach into the container", () => {
-    const users = filesIn("presentation").filter((f) => importsOf(f).includes("di"));
+  it("only pages reach into the container and the code of the server", () => {
+    const users = filesIn("presentation").filter((f) => importsOf(f).some((t) => t === "di" || t === "server"));
     expect(users.filter((f) => !f.includes("/pages/"))).toEqual([]);
   });
 });

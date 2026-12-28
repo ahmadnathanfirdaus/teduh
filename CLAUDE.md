@@ -3,6 +3,8 @@
 A sample website on top of compose-typescript: a car maker that does not exist. `api/` (Bun, SQLite) and `web/` (exported to HTML). Use bun.
 
 - MVVM with three layers in `web/src`; only files in `pages/` take things from `di/container.ts`.
+- `web/src/server/` only runs on the server and holds what the browser must not see. Only `pages/` use it, in `load()` and `actions`.
+- `/offer` is made for every request (`rendering = "server"`) and has to work without JavaScript: no `SearchableSelect` or calendar in there.
 - English is the default language, at `/`. Indonesian is at `/id`. Interface text is in `web/src/resources/values/strings.json` (English) and `values-id/strings.json`; content is in `api/seed/`, in both languages too.
 - Write the English first, in American spelling and as a native speaker would say it, not as a translation of the Indonesian.
 - API: one folder per context, `handler` → `service` → `repository`. SQL only in repositories. Rules for dates and people exist twice on purpose, in `api/` and in `web/src/domain`; change both.

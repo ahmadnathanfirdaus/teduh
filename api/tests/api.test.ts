@@ -171,3 +171,21 @@ describe("the server", () => {
     expect(plainLine("Ani\u001b[2J\n  Putri\u202e")).toBe("Ani [2J Putri");
   });
 });
+
+describe("who a form is from", () => {
+  test("the server of the website may say it, and nobody else", async () => {
+    const own = startServer(db, { port: 0, allowedOrigins: [], secret: "s3cret", now: () => NOW });
+    const send = async (headers: Record<string, string>) =>
+      (await fetch(new URL("/api/offers", own.url), { method: "POST", body: JSON.stringify(offer), headers })).status;
+    try {
+      for (let i = 0; i < 8; i++) await send({ "X-Api-Secret": "s3cret", "X-Visitor": "1.2.3.4" });
+      expect(await send({ "X-Api-Secret": "s3cret", "X-Visitor": "1.2.3.4" })).toBe(429);
+      expect(await send({ "X-Api-Secret": "s3cret", "X-Visitor": "1.2.3.5" })).toBe(201);
+      // Without the secret the header means nothing, so these all come from this computer.
+      for (let i = 0; i < 8; i++) await send({ "X-Visitor": `5.5.5.${i}` });
+      expect(await send({ "X-Api-Secret": "wrong", "X-Visitor": "9.9.9.9" })).toBe(429);
+    } finally {
+      own.stop(true);
+    }
+  });
+});

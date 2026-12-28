@@ -1,3 +1,4 @@
+import { createHash, timingSafeEqual } from "node:crypto";
 import type { BunRequest, Server } from "bun";
 import { parseLocale, type Locale } from "../locale.ts";
 import { clientKey } from "./client-key.ts";
@@ -41,8 +42,16 @@ export const corsHeaders = (origin: string | null, allowed: string[]): Record<st
   }),
 });
 
+/** The server of the website sends forms on, and says for whom. From anybody else the header means nothing. */
+const visitorOf = (request: Request, secret: string | null): string | null => {
+  const given = request.headers.get("X-Api-Secret");
+  if (!secret || !given) return null;
+  const [a, b] = [given, secret].map((text) => createHash("sha256").update(text).digest());
+  return timingSafeEqual(a, b) ? request.headers.get("X-Visitor") : null;
+};
+
 /** Turns context routes into the route table of Bun.serve, with CORS and error handling applied once. */
-export const toBunRoutes = (contexts: Routes[], allowedOrigins: string[]) => {
+export const toBunRoutes = (contexts: Routes[], allowedOrigins: string[], secret: string | null) => {
   type Handler = (request: BunRequest<any>, server: Server<unknown>) => Promise<Response>;
   const table: Record<string, Partial<Record<string, Handler>>> = {};
 
@@ -57,7 +66,7 @@ export const toBunRoutes = (contexts: Routes[], allowedOrigins: string[]) => {
           request, query,
           params: request.params ?? {},
           locale: parseLocale(query.get("locale")),
-          clientKey: clientKey(server.requestIP(request)?.address ?? "unknown"),
+          clientKey: clientKey(visitorOf(request, secret) ?? server.requestIP(request)?.address ?? "unknown"),
         });
         response = result instanceof Reply ? Response.json(result.body, { status: result.status }) : Response.json(result);
       } catch (error) {

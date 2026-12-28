@@ -1,21 +1,10 @@
-import { ViewModel, mutableStateOf } from "compose-typescript";
+import { ViewModel } from "compose-typescript";
 import type { CarSummary, Color, Variant } from "../../domain/cars/car.ts";
-import { instalmentsOf, type Instalments, type OfferRepository, type OfferRequest, type OfferResult } from "../../domain/offers/offer.ts";
+import { instalmentsOf, type Instalments, type OfferRequest } from "../../domain/offers/offer.ts";
 
-export interface ReceivedOffer {
-  code: string;
-  request: OfferRequest;
-}
-
+/** The numbers of an offer, for the form and for the ticket. */
 export class OfferViewModel extends ViewModel {
-  readonly received = mutableStateOf<ReceivedOffer | null>(null);
-
-  constructor(
-    private readonly offers: OfferRepository,
-    private readonly locale: string,
-    readonly cars: CarSummary[],
-    readonly colors: Color[],
-  ) {
+  constructor(readonly cars: CarSummary[], readonly colors: Color[]) {
     super();
   }
 
@@ -35,14 +24,5 @@ export class OfferViewModel extends ViewModel {
   }
   instalmentsOf(request: Pick<OfferRequest, "variant" | "color" | "downPaymentPercent" | "months">): Instalments {
     return instalmentsOf(this.priceOf(request), request.downPaymentPercent, request.months);
-  }
-
-  async send(request: OfferRequest, signal?: AbortSignal): Promise<OfferResult> {
-    const result = await this.offers.send(request, this.locale, signal);
-    if (!signal?.aborted && result.outcome === "received") this.received.value = { code: result.code, request };
-    return result;
-  }
-  startOver(): void {
-    this.received.value = null;
   }
 }

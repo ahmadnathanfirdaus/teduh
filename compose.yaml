@@ -3,6 +3,17 @@ services:
     build: { context: ., target: web }
     image: teduh-web
     ports: ["127.0.0.1:${PORT:-8202}:8080"]
+    depends_on: [server]
+
+  # Makes the pages with a form, behind the web server. It asks the API for a visitor, and says for whom.
+  server:
+    build: { context: ., target: server }
+    image: teduh-server
+    environment:
+      ORIGIN: http://localhost:${PORT:-8202}
+      TRUST_PROXY: 1
+      API_URL: http://api:8790
+      API_SECRET: ${API_SECRET:-only-for-trying-this-out}
     depends_on: [api]
 
   # The browser asks it for free times, search, and forms. Its address is written into the pages: VITE_API_URL in web/.env.
@@ -11,6 +22,7 @@ services:
     image: teduh-api
     environment:
       API_ALLOWED_ORIGINS: http://localhost:${PORT:-8202}
+      API_SECRET: ${API_SECRET:-only-for-trying-this-out}
     ports: ["127.0.0.1:8790:8790"]
     volumes: [data:/data]
 
