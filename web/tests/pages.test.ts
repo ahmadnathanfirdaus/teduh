@@ -10,6 +10,8 @@ const read = (file: string) => readFileSync(join(DIST, file), "utf8");
 const files = existsSync(DIST)
   ? readdirSync(DIST, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".html"))
   : [];
+/** The server makes these when somebody asks, because they take a form. They have no file, but they are linked and in the sitemap. */
+const PER_REQUEST = ["offer", "id/offer"];
 const isIndonesian = (file: string) => file.startsWith("id/");
 const isMissingPage = (file: string) => file.endsWith("404.html");
 const body = (html: string) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "");
@@ -50,7 +52,7 @@ describe.skipIf(!files.length)("the exported pages", () => {
     for (const file of files) {
       for (const [, href] of body(read(file)).matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) {
         const path = href.replace(/^\/|\/$/g, "");
-        if (!files.includes(join(path, "index.html"))) missing.add(`${file} -> ${href}`);
+        if (!PER_REQUEST.includes(path) && !files.includes(join(path, "index.html"))) missing.add(`${file} -> ${href}`);
       }
     }
     expect([...missing]).toEqual([]);
@@ -60,7 +62,9 @@ describe.skipIf(!files.length)("the exported pages", () => {
     expect(read("models/lumbung/index.html")).toMatch(/"@type":"Car"/);
     expect(read("news/how-deep-is-too-deep/index.html")).toMatch(/"@type":"NewsArticle"/);
     const sitemap = readFileSync(join(DIST, "sitemap.xml"), "utf8");
-    expect(sitemap.match(/<loc>/g)!.length).toBe(files.filter((f) => !isMissingPage(f)).length);
+    const listed = [...sitemap.matchAll(/<loc>https?:\/\/[^/<]+\/?([^<]*)/g)].map(([, path]) => path);
+    const pages = files.filter((f) => !isMissingPage(f)).map((f) => f.replace(/\/?index\.html$/, ""));
+    expect(listed.sort()).toEqual([...pages, ...PER_REQUEST].sort());
   });
 
   it("name English as the language for everybody else", () => {
