@@ -46,7 +46,7 @@ const Times = (form: FormState<TestDriveRequest>, vm: TestDriveViewModel) => {
 
 export const TimeStep = (form: FormState<TestDriveRequest>, vm: TestDriveViewModel) => {
   const locale = rememberLocale();
-  const today = rememberToday(ZONE).value;
+  const today = rememberToday(ZONE);
   const { dealer, model, date } = form.values;
   DisposableEffect(dealer, model, date, () => vm.loadTimes({ dealer, model, date }));
 

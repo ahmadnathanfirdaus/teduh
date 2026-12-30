@@ -31,7 +31,7 @@ const MenuLink = (href: string, text: string) => {
 
 /** Thin bar at the top while the data for the next page is on its way. */
 const LoadingBar = () => {
-  if (!LocalRouter.current.isNavigating.value) return;
+  if (!LocalRouter.current.isNavigating) return;
   Element("div", {
     modifier: Modifier.position("fixed", { top: 0, left: 0, right: 0 }).height(4).zIndex(60).background(theme.colors.signal),
     attrs: { role: "progressbar", "aria-label": stringResource("loading_page"), "data-k-motion": "pulse" },

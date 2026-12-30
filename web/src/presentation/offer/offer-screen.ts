@@ -64,7 +64,7 @@ export const OfferScreen = ({ vm, form, dealers }: OfferScreenProps) => {
         });
         Part(stringResource("offer_part_payment"), () => {
           Slider({
-            label: stringResource("offer_down_payment"), ...DOWN_PAYMENT, valueText: `${form.values.downPaymentPercent}%`, ...form.field("downPaymentPercent"),
+            label: stringResource("offer_down_payment"), ...DOWN_PAYMENT, valueText: () => `${form.values.downPaymentPercent}%`, ...form.field("downPaymentPercent"),
           });
           RadioGroup({
             label: stringResource("offer_months"), name: form.field("months").name, value: String(form.values.months), options: MONTHS.map((m) => ({ value: String(m), label: stringResource("offer_months_value", m) })),

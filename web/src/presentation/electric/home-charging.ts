@@ -15,7 +15,7 @@ export const HomeCharging = (vm: RangeViewModel) => {
   Grid({ columns: { base: 1, lg: "minmax(280px, 1fr) 2fr" }, gap: "clamp(44px, 6vw, 112px)" }, () => {
     Column({ modifier: Modifier.fillMaxWidth().css({ gap: "28px" }) }, () => {
       Slider({
-        label: stringResource("home_km"), value: vm.kmPerDay.value, min: 10, max: 150, step: 5, valueText: `${vm.kmPerDay.value} km`,
+        label: stringResource("home_km"), value: vm.kmPerDay.value, min: 10, max: 150, step: 5, valueText: () => `${vm.kmPerDay.value} km`,
         onValueChange: (km) => { vm.kmPerDay.value = km; },
       });
       RadioGroup({
