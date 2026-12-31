@@ -4,7 +4,7 @@ COPY package.json bun.lock ./
 COPY api/package.json api/
 COPY web/package.json web/
 # The project links the framework from a folder next to it. The image takes it from npm.
-RUN sed -i 's/"link:compose-typescript"/"^0.3.0"/' web/package.json && bun install
+RUN sed -i 's/"link:compose-typescript"/"^1.0.0"/' web/package.json && bun install
 COPY . .
 # COPY brought the original back. Only its line about the framework differs, and that is installed.
 # The build starts the API by itself, because the pages are filled from it.
